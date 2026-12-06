@@ -1,20 +1,27 @@
 Floyd Pattern - 1 
+
 Print a right-angled triangle pattern using integers. See the example for more details.
 
 Input Format
+
 The first and only line of input contains a single integer N - the size of the triangle.
 
 Output Format
+
 For the given integer, print the right-angled triangle pattern.
 
 Constraints
+
 1 <= N <= 50
 
 Example
+
 Input
+
 6
 
 Output
+
 1
 2 3
 4 5 6

@@ -1,20 +1,27 @@
 Multiplication Table 
+
 Print the multiplication table for the given integer - N.
 
 Input Format
+
 The first and only line of input contains a single integer N.
 
 Output Format
+
 Print multiplication table for given integer N.
 
 Constraints
+
 -105 <= N <= 105
 
 Example
+
 Input
+
 9
 
 Output
+
 9 * 1 = 9
 9 * 2 = 18
 9 * 3 = 27
