@@ -11,10 +11,10 @@ Output Format
 For each test case, print "Case #[test_case_number]:" followed by a 2N x 2N grid showing the checkered layout where adjacent 2x2 blocks alternate between '*' and '-'.
 
 Constraints
-
-`1 <= T <= 50`
-`1 <= N <= 20`
-
+```
+1 <= T <= 50
+1 <= N <= 20
+```
 Example
 
 Input

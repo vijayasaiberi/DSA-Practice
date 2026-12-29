@@ -12,7 +12,7 @@ For the given integers W and L, print the hollow rectangle pattern.
 
 Constraints
 
-2 <= W <= 50
+2 <= W <= 50<br>
 2 <= L <= 50
 
 Example
@@ -22,8 +22,9 @@ Input
 5 4
 
 Output
-
+```
 * * * * *
 *       *
 *       *
 * * * * *
+```

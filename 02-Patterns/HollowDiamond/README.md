@@ -12,19 +12,19 @@ For each test case, print "Case #[test_case_number]:" followed by an N x N grid 
 
 Constraints
 
-1 <= T <= 50
+1 <= T <= 50<br>
 3 <= N <= 99 (N is always an odd integer)
 
 Example
 
 Input
-
+```
 2
 5
 7
-
+```
 Output
-
+```
 Case #1:
 
   *  
@@ -41,3 +41,4 @@ Case #2:
  *   * 
   * *  
    *   
+```

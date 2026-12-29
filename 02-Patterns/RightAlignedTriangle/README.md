@@ -12,21 +12,21 @@ For each test case, print the test case number as shown, followed by the pattern
 
 Constraints
 
-1 <= T <= 100
+1 <= T <= 100<br>
 1 <= N <= 100
 
 Example
 
 Input
-
+```
 4
 2
 1
 5
 10
-
+```
 Output
-
+```
 Case #1:
 
  *
@@ -55,3 +55,4 @@ Case #4:
   ********
  *********
 **********
+```
