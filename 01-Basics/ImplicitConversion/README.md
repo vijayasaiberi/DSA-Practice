@@ -10,16 +10,6 @@ Output Format
 
 Print a single floating-point number representing the widened value showing the decimal extension.
 
-Constraints
-
-No input constraints apply.
-
-Example
-
-Input
-
-(No Input)
-
 Output
 
 25.0

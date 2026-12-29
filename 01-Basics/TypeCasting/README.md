@@ -8,21 +8,11 @@ This program does not take any external input (hardcoded values inside the sourc
 
 Output Format
 
-Print two lines representing the data states:
-Line 1: The original integer value of A
+Print two lines representing the data states:<br>
+Line 1: The original integer value of A<br>
 Line 2: The widened floating-point double value of B
-
-Constraints
-
-No input constraints apply.
-
-Example
-
-Input
-
-(No Input)
 
 Output
 
-10
+10<br>
 10.0

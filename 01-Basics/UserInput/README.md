@@ -4,28 +4,28 @@ Read a user's name (string) and age (integer) from the standard console input an
 
 Input Format
 
-Line 1: A string representing the user's name.
+Line 1: A string representing the user's name.<br>
 Line 2: An integer representing the user's age.
 
 Output Format
 
-Print two lines in the following format:
-Line 1: Name: [Input Name]
+Print two lines in the following format:<br>
+Line 1: Name: [Input Name]<br>
 Line 2: Age: [Input Age]
 
 Constraints
 
-1 <= Length of Name <= 100
+1 <= Length of Name <= 100<br>
 0 <= Age <= 150
 
 Example
 
 Input
 
-Vijay
+Vijay<br>
 20
 
 Output
 
-Name: Vijay
+Name: Vijay<br>
 Age: 20

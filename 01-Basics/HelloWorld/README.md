@@ -10,16 +10,6 @@ Output Format
 
 Print a single line containing the text "Hello World!".
 
-Constraints
-
-No input constraints apply.
-
-Example
-
-Input
-
-(No Input)
-
 Output
 
 Hello World!

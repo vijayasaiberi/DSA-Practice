@@ -8,8 +8,8 @@ A single line containing two space-separated integers A and B.
 
 Output Format
 
-Print two lines representing the swapped values:
-Line 1: The new value of A (original value of B)
+Print two lines representing the swapped values:<br>
+Line 1: The new value of A (original value of B)<br>
 Line 2: The new value of B (original value of A)
 
 Constraints
@@ -24,5 +24,5 @@ Input
 
 Output
 
-45
+45<br>
 12

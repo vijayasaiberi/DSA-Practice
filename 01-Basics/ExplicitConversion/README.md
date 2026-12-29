@@ -10,16 +10,6 @@ Output Format
 
 Print a single integer representing the truncated whole number value after dropping the decimal part.
 
-Constraints
-
-No input constraints apply.
-
-Example
-
-Input
-
-(No Input)
-
 Output
 
 25

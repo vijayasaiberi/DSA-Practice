@@ -12,15 +12,15 @@ Print a single floating-point value representing the calculated Simple Interest.
 
 Constraints
 
-0 <= P <= 10^7
-0 <= R <= 10^2
+0 <= P <= 10^7<br>
+0 <= R <= 10^2<br>
 0 <= T <= 10^2
 
 Example
 
 Input
 
-10000 5.5 2
+10000  5.5 2
 
 Output
 

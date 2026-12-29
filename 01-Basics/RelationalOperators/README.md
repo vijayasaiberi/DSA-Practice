@@ -9,13 +9,13 @@ A single line containing two space-separated integers A and B.
 
 Output Format
 
-Print six lines representing the boolean results (true or false) in the following order:
-Line 1: Is A greater than B? (A > B)
-Line 2: Is A less than B? (A < B)
-Line 3: Is A equal to B? (A == B)
-Line 4: Is A not equal to B? (A != B)
-Line 5: Is A greater than or equal to B? (A >= B)
-Line 6: Is A less than or equal to B? (A <= B)
+Print six lines representing the boolean results (true or false) in the following order:<br>
+Line 1: Is A greater than B? (A > B)<br>
+Line 2: Is A less than B? (A < B)<br>
+Line 3: Is A equal to B? (A == B)<br>
+Line 4: Is A not equal to B? (A != B)<br>
+Line 5: Is A greater than or equal to B? (A >= B)<br>
+Line 6: Is A less than or equal to B? (A <= B)<br>
 
 Constraints
 
@@ -29,9 +29,9 @@ Input
 
 Output
 
-false
-true
-false
-true
-false
+false<br>
+true<br>
+false<br>
+true<br>
+false<br>
 true
