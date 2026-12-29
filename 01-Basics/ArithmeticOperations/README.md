@@ -28,7 +28,7 @@ Input
 
 Output
 
-13
+13  
 7
 30
 3

@@ -20,6 +20,5 @@ Input
 
 5.5
 
-Output
-
+Output<br>
 94.985
