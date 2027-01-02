@@ -1,4 +1,3 @@
-package Narcissistic;
 import java.io.*;
 import java.util.*;
 public class Narcissistic{
